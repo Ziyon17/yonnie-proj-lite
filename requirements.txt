@@ -1,0 +1,22 @@
+# Gmail
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.0.0
+
+# Web scraping
+playwright>=1.40.0
+
+# Notion
+requests>=2.31.0
+
+# WhatsApp / Twilio
+twilio>=8.0.0
+
+# Web server (webhook)
+fastapi>=0.110.0
+uvicorn>=0.27.0
+python-multipart>=0.0.9
+
+# Env management
+python-dotenv>=1.0.0
